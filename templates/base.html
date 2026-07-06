@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Моя бібліотека{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>📚 Моя бібліотека</h1>
+
+    <hr>
+
+    <a href="/">Головна</a> |
+    <a href="/books">Книги</a> |
+    <a href="/about">Про сайт</a>
+
+    <hr>
+
+    {% block content %}
+    {% endblock %}
+
+</body>
+
+</html>
